@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Sonaa ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- 🔐 LOCK SCREEN -->
+<div id="lockScreen">
+  <div class="lock-box">
+    <h2>Only for my Sonaa ❤️</h2>
+    <p>Enter our special date ❤️</p>
+
+    <input type="password" id="lovePassword" placeholder="Enter code...">
+    <button onclick="checkPassword()">Unlock ❤️</button>
+
+    <p id="errorMsg"></p>
+  </div>
+</div>
+
+<!-- 🎬 INTRO -->
+<div id="introScreen">
+  <div class="intro-content">
+    <h1 class="fade">To My Sonaa ❤️</h1>
+    <p class="fade delay1">Not just a website...</p>
+    <p class="fade delay2">A little piece of my heart</p>
+    <p class="fade delay3 bengali">তুমি আমার সবচেয়ে সুন্দর অভ্যাস</p>
+  </div>
+</div>
+
+<!-- 🌌 PARTICLES -->
+<div id="particles"></div>
+
+<!-- 🎵 MUSIC -->
+<audio id="bgMusic" loop>
+  <source src="robbers.mp3" type="audio/mp3">
+</audio>
+
+<!-- ❤️ HERO -->
+<section class="section center">
+  <img src="hero.jpg" class="hero-img">
+  <h1>Our 2nd Year ❤️</h1>
+  <button onclick="startExperience()">Start ❤️</button>
+</section>
+
+<!-- 💌 MESSAGE -->
+<section class="section hidden" id="loveSection">
+  <h2 id="loveText"></h2>
+
+  <p class="quote">
+    You’re more beautiful than a lily flower… 🌸<br>
+    and even that feels like an understatement when it’s you.
+  </p>
+</section>
+
+<!-- 💞 QUIZ -->
+<section class="section hidden" id="quizSection">
+  <h2>One question for you ❤️</h2>
+  <p>Who loves you the most?</p>
+
+  <button onclick="checkAnswer(true)">Me 😌</button>
+  <button onclick="checkAnswer(false)">Someone else 😒</button>
+
+  <p id="quizResult"></p>
+</section>
+
+<!-- 📸 GALLERY -->
+<section class="section hidden">
+  <h2>Our Memories 📸</h2>
+
+  <div class="gallery">
+    <img src="img1.jpg" onclick="openImage(this.src)">
+    <img src="img2.jpg" onclick="openImage(this.src)">
+    <img src="img3.jpg" onclick="openImage(this.src)">
+  </div>
+</section>
+
+<!-- 📸 FULLSCREEN VIEW -->
+<div id="imageViewer" onclick="closeImage()">
+  <img id="fullImage">
+</div>
+
+<!-- 💖 FINAL -->
+<section class="section hidden">
+  <button onclick="showFinal()">Click Me ❤️</button>
+
+  <p id="finalMsg" class="hidden">
+    I don’t just want moments with you…<br>
+    I want a lifetime, Sonaa ❤️
+  </p>
+
+  <a href="tel:919369635761" class="call-btn hidden" id="callBtn">
+    Call Me ❤️
+  </a>
+
+  <p class="heart hidden" id="heart">❤️</p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
